@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  background: black;
+  color: #00ff00;
+  font-family: 'Courier New', Courier, monospace;
+  overflow: hidden;
+}
+
+.matrix {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 255, 0, 0.1) 0px,
+    rgba(0, 255, 0, 0.1) 2px,
+    transparent 2px,
+    transparent 4px
+  );
+  animation: flicker 0.2s infinite;
+}
+
+@keyframes flicker {
+  0% { opacity: 0.9; }
+  50% { opacity: 0.6; }
+  100% { opacity: 0.9; }
+}
+
+.terminal {
+  position: absolute;
+  top: 20%;
+  left: 10%;
+  right: 10%;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  border: 2px solid #00ff00;
+  box-shadow: 0 0 20px #00ff00;
+}
+
+#access-btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: black;
+  color: #00ff00;
+  border: 2px solid #00ff00;
+  cursor: pointer;
+  font-size: 1em;
+}
+
+#access-btn:hover {
+  background: #00ff00;
+  color: black;
+}
